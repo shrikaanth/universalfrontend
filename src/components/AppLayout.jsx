@@ -73,6 +73,13 @@ const AppLayout = ({ children }) => {
             roles: ['admin'],
         },
         {
+            key: 'schemes',
+            label: 'Incentive Schemes',
+            icon: <BarChartIcon fontSize="small" />,
+            path: '/schemes',
+            roles: ['admin', 'hr'],
+        },
+        {
             key: 'data-inputs',
             label: 'Data Inputs',
             icon: <ClipboardListIcon fontSize="small" />,

@@ -14,6 +14,8 @@ import MachineDetails from './pages/MachineDetails';
 import IncentiveCalculation from './pages/IncentiveCalculation';
 import EmployeeManagement from './pages/EmployeeManagement';
 import ProductionEntry from './pages/ProductionEntry';
+import SchemeList from './pages/SchemeList';
+import SchemeBuilder from './pages/SchemeBuilder';
 
 function App() {
   return (
@@ -99,6 +101,26 @@ function App() {
                 <ProtectedRoute>
                   <AppLayout>
                     <ProductionEntry />
+                  </AppLayout>
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/schemes"
+              element={
+                <ProtectedRoute>
+                  <AppLayout>
+                    <SchemeList />
+                  </AppLayout>
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/schemes/:schemeId/edit"
+              element={
+                <ProtectedRoute>
+                  <AppLayout>
+                    <SchemeBuilder />
                   </AppLayout>
                 </ProtectedRoute>
               }
